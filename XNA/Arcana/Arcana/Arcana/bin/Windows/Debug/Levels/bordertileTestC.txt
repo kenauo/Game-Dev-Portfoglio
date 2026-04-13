@@ -1,0 +1,45 @@
+protected override void setStage()
+{
+levelStage.setBorderTile(0,-7,3);
+levelStage.setBorderTile(0,-7,4);
+levelStage.setBorderTile(0,-7,6);
+levelStage.setBorderTile(0,-7,7);
+levelStage.setBorderTile(0,-7,8);
+levelStage.setBorderTile(0,-6,3);
+levelStage.setBorderTile(0,-6,4);
+levelStage.setBorderTile(0,-6,6);
+levelStage.setBorderTile(0,-6,7);
+levelStage.setBorderTile(0,-6,8);
+levelStage.setBorderTile(0,-5,3);
+levelStage.setBorderTile(0,-5,4);
+levelStage.setBorderTile(0,-5,6);
+levelStage.setBorderTile(0,-5,7);
+levelStage.setBorderTile(0,-5,8);
+levelStage.setBorderTile(0,-9,6);
+levelStage.setBorderTile(0,-8,6);
+levelStage.setBorderTile(0,-4,6);
+levelStage.setBorderTile(0,-3,6);
+levelStage.setBorderTile(0,-2,6);
+levelStage.setBorderTile(0,-1,6);
+levelStage.setBorderTile(0,-8,4);
+levelStage.setBorderTile(0,-4,4);
+levelStage.setBorderTile(0,-3,4);
+levelStage.setBorderTile(0,-2,4);
+levelStage.setBorderTile(0,-1,4);
+levelStage.setBorderTile(0,0,4);
+levelStage.setBorderTile(0,1,4);
+levelStage.setBorderTile(0,-6,5);
+base.setStage();
+}
+protected override void setInteractables()
+{
+base.setInteractables();
+}
+protected override void setObstacles()
+{
+base.setObstacles();
+}
+protected override void setEnemies()
+{
+base.setEnemies();
+}

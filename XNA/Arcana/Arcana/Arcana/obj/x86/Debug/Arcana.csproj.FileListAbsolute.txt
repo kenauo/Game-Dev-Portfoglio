@@ -1,0 +1,317 @@
+C:\Users\Kenneth\Documents\Arcana\Arcana\obj\x86\Debug\Arcana.csprojResolveAssemblyReference.cache
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Arcana.exe
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Arcana.pdb
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\MonoGame.Framework.dll
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.MediaFoundation.dll
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.dll
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.XAudio2.dll
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct3D11.dll
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.DXGI.dll
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct2D1.dll
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Lidgren.Network.dll
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.XInput.dll
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.RawInput.dll
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct3D9.dll
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.MediaFoundation.xml
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.xml
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.XAudio2.xml
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct3D11.xml
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.DXGI.xml
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct2D1.xml
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.XInput.xml
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.RawInput.xml
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct3D9.xml
+C:\Users\Kenneth\Documents\Arcana\Arcana\obj\x86\Debug\Arcana.exe
+C:\Users\Kenneth\Documents\Arcana\Arcana\obj\x86\Debug\Arcana.pdb
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Character\AutoShield.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Character\Empress.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Character\FIRE.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Character\Fortune.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Character\FortuneProfile.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Character\Grey orb.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Character\MC.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Character\Priestess.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Character\Sparkle.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Character\White orb.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Decoration\Chandelier.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Decoration\Torch.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Decoration\Window.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Butler.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\DialogueBox.jpg
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Empress.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Fortune.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\girlcheery.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Maid.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\MC.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Priestess.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Takao.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Dot.bmp
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Enemy\Bat.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Enemy\Knife.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Interactable\Door.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Interactable\Fortune.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Interface\ClockBase.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Emblem1.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Emblem2.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Emblem3.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Hour.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Interface\HPpart.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Minute.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Level\Att.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Level\BGTile.jpg
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Level\Def.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Level\GameOver.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Level\HPup.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Level\Tile.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\ArcadeDoor.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Elevator.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Light.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Platform.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\SlideDoor.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Switch.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\SwitchButton.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Plan\gohan.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Plan\IconBlue.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Plan\IconRed.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Plan\MC.png
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Plan\Plan.jpg
+C:\Users\Kenneth\Documents\Arcana\Arcana\bin\Windows\Debug\Content\Fonts\testFont.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\obj\x86\Debug\Arcana.exe
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\obj\x86\Debug\Arcana.pdb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\obj\x86\Debug\Arcana.csprojResolveAssemblyReference.cache
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Fonts\testFont.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Arcana.exe
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Arcana.pdb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\MonoGame.Framework.dll
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.MediaFoundation.dll
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.dll
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.XAudio2.dll
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct3D11.dll
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.DXGI.dll
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct2D1.dll
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Lidgren.Network.dll
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.XInput.dll
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.RawInput.dll
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct3D9.dll
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.MediaFoundation.xml
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.xml
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.XAudio2.xml
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct3D11.xml
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.DXGI.xml
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct2D1.xml
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.XInput.xml
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.RawInput.xml
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct3D9.xml
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\AutoShield.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\Empress.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\FIRE.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\Fortune.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\FortuneProfile.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\Grey orb.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\MC.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\Priestess.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\Sparkle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\White orb.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Decoration\chandelier.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Decoration\torch.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Decoration\window.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Butler.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\DialogueBox.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Empress.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Fortune.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\girlcheery.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Maid.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\MC.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Priestess.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Takao.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dot.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Enemy\Bat.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Enemy\Knife.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interactable\Door.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interactable\Fortune.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\ClockBase.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Emblem1.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Emblem2.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Emblem3.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Hour.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\HPpart.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Minute.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Att.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\BGTile.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Def.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\GameOver.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\HPup.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Tile.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Light.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Platform.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\SlideDoor.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Switch.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Plan\ArcadeDoor.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Plan\IconBlue.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Plan\IconRed.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Plan\MC.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Plan\Plan.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Elevator.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\SwitchButton.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Crystal1.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Crystal2.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Crystal3.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Crystal4.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Crystal5.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Crystal6.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\DeathCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\FortuneCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\MagicianCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\PriestessCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\StrengthCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\ChariotCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\EmpressCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\EmperorCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\HierophantCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\LoversCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\JusticeCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\LustCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\HangedCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\HermitCircle.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Buff\FortuneBuff.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Buff\MagicianBuff.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Buff\PriestessBuff.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Buff\StrengthBuff.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\FortuneBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\MagicianBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\StrengthBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\DeathBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\HangedBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\LustBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\HermitBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\JusticeBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\ChariotBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\LoversBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\HierophantBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\EmperorBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\EmpressBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\PriestessBubble.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Shelf.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\DBlock.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\BorderTile.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Ladder.xnb
+C:\Users\Kenneth\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\LightScreen.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\obj\x86\Debug\Arcana.exe
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\obj\x86\Debug\Arcana.pdb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Fonts\testFont.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\AutoShield.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\Empress.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\FIRE.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\Fortune.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\FortuneProfile.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\Grey orb.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\MC.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\Priestess.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\Sparkle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Character\White orb.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Decoration\chandelier.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Decoration\torch.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Decoration\window.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Butler.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\DialogueBox.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Empress.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Fortune.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\girlcheery.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Maid.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\MC.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Priestess.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dialogue\Takao.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Dot.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Enemy\Bat.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Enemy\Knife.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interactable\Door.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interactable\Fortune.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\ClockBase.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Emblem1.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Emblem2.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Emblem3.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Hour.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\HPpart.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Interface\Minute.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Att.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\BGTile.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Def.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\GameOver.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\HPup.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Tile.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Light.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Platform.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\SlideDoor.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Switch.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Plan\ArcadeDoor.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Plan\IconBlue.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Plan\IconRed.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Plan\MC.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Plan\Plan.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Elevator.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\SwitchButton.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Crystal1.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Crystal2.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Crystal3.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Crystal4.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Crystal5.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\Crystal6.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\DeathCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\FortuneCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\MagicianCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\PriestessCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\StrengthCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\ChariotCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\EmpressCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\EmperorCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\HierophantCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\LoversCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\JusticeCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\LustCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\HangedCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Circle\HermitCircle.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Buff\FortuneBuff.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Buff\MagicianBuff.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Buff\PriestessBuff.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Buff\StrengthBuff.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\FortuneBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\MagicianBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\StrengthBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\DeathBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\HangedBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\LustBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\HermitBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\JusticeBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\ChariotBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\LoversBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\HierophantBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\EmperorBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\EmpressBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Emblem\Bubble\PriestessBubble.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Shelf.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\DBlock.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\BorderTile.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Obstacle\Ladder.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Content\Level\LightScreen.xnb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Arcana.exe
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Arcana.pdb
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.MediaFoundation.dll
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.dll
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.XAudio2.dll
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct3D11.dll
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.DXGI.dll
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct2D1.dll
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\Lidgren.Network.dll
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.XInput.dll
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.RawInput.dll
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct3D9.dll
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.MediaFoundation.xml
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.xml
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.XAudio2.xml
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct3D11.xml
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.DXGI.xml
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct2D1.xml
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.XInput.xml
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.RawInput.xml
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\bin\Windows\Debug\SharpDX.Direct3D9.xml
+D:\User\Documents\Code st0ff\Arcana\Arcana\Arcana\obj\x86\Debug\Arcana.csprojResolveAssemblyReference.cache

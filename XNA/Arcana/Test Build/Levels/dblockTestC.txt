@@ -1,0 +1,18 @@
+protected override void setStage()
+{
+base.setStage();
+}
+protected override void setInteractables()
+{
+base.setInteractables();
+}
+protected override void setObstacles()
+{
+Obstacles.Add(new DBlock(game, spriteBatch, levelStage,-7,3,3,null));
+Obstacles.Add(new DBlock(game, spriteBatch, levelStage,-3,6,3,new int[] {1000}));
+base.setObstacles();
+}
+protected override void setEnemies()
+{
+base.setEnemies();
+}

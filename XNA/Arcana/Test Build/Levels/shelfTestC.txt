@@ -1,0 +1,18 @@
+protected override void setStage()
+{
+base.setStage();
+}
+protected override void setInteractables()
+{
+base.setInteractables();
+}
+protected override void setObstacles()
+{
+Obstacles.Add(new Shelf(game, spriteBatch, levelStage,-5,5,1,this));
+Obstacles.Add(new Shelf(game, spriteBatch, levelStage,-5,2,3,this));
+base.setObstacles();
+}
+protected override void setEnemies()
+{
+base.setEnemies();
+}

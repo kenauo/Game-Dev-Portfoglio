@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfArrayOfArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ArrayOfArrayOfString />
+  <ArrayOfArrayOfString />
+  <ArrayOfArrayOfString />
+  <ArrayOfArrayOfString />
+  <ArrayOfArrayOfString>
+    <ArrayOfString>
+      <string>Arcana.Obstacles.Shelf</string>
+      <string>-5</string>
+      <string>5</string>
+      <string>1</string>
+    </ArrayOfString>
+    <ArrayOfString>
+      <string>Arcana.Obstacles.Shelf</string>
+      <string>-5</string>
+      <string>2</string>
+      <string>3</string>
+    </ArrayOfString>
+  </ArrayOfArrayOfString>
+  <ArrayOfArrayOfString />
+</ArrayOfArrayOfArrayOfString>

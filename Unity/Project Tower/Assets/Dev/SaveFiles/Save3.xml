@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfArrayOfArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ArrayOfArrayOfString>
+    <ArrayOfString>
+      <string>T2</string>
+      <string>0</string>
+      <string>1.6</string>
+      <string>T2_0</string>
+      <string>T2_3</string>
+      <string>T2_15</string>
+      <string>T2_18</string>
+    </ArrayOfString>
+    <ArrayOfString>
+      <string>T2</string>
+      <string>-0.8</string>
+      <string>0</string>
+      <string>T2_0</string>
+      <string>T2_3</string>
+      <string>T2_15</string>
+      <string>T2_18</string>
+    </ArrayOfString>
+    <ArrayOfString>
+      <string>T2</string>
+      <string>0.8</string>
+      <string>0</string>
+      <string>T2_0</string>
+      <string>T2_3</string>
+      <string>T2_15</string>
+      <string>T2_18</string>
+    </ArrayOfString>
+    <ArrayOfString>
+      <string>T2</string>
+      <string>0</string>
+      <string>-1.6</string>
+      <string>T2_0</string>
+      <string>T2_3</string>
+      <string>T2_15</string>
+      <string>T2_18</string>
+    </ArrayOfString>
+  </ArrayOfArrayOfString>
+  <ArrayOfArrayOfString />
+  <ArrayOfArrayOfString />
+</ArrayOfArrayOfArrayOfString>

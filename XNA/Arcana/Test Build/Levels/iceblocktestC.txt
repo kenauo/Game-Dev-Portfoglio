@@ -1,0 +1,42 @@
+protected override void setStage()
+{
+levelStage.setTile(0,-10,1);
+levelStage.setTile(0,-9,1);
+levelStage.setTile(0,-8,1);
+levelStage.setTile(0,-7,1);
+levelStage.setTile(0,-6,1);
+levelStage.setTile(0,-5,1);
+levelStage.setTile(0,-4,1);
+levelStage.setTile(0,-3,1);
+levelStage.setTile(0,-2,1);
+levelStage.setTile(0,-1,1);
+levelStage.setTile(0,0,1);
+levelStage.setTile(0,1,1);
+levelStage.setTile(0,2,1);
+levelStage.setTile(0,3,1);
+levelStage.setTile(0,4,1);
+levelStage.setTile(0,5,1);
+base.setStage();
+}
+protected override void setInteractables()
+{
+base.setInteractables();
+}
+protected override void setObstacles()
+{
+Obstacles.Add(new IceBlock(game, spriteBatch, levelStage,-6,1,false));
+Obstacles.Add(new IceBlock(game, spriteBatch, levelStage,-5,1,false));
+Obstacles.Add(new IceBlock(game, spriteBatch, levelStage,-4,1,false));
+Obstacles.Add(new IceBlock(game, spriteBatch, levelStage,-3,1,false));
+Obstacles.Add(new IceBlock(game, spriteBatch, levelStage,-2,1,false));
+Obstacles.Add(new IceBlock(game, spriteBatch, levelStage,-1,1,false));
+Obstacles.Add(new IceBlock(game, spriteBatch, levelStage,0,1,false));
+Obstacles.Add(new IceBlock(game, spriteBatch, levelStage,1,1,false));
+Obstacles.Add(new IceBlock(game, spriteBatch, levelStage,2,1,false));
+Obstacles.Add(new IceBlock(game, spriteBatch, levelStage,3,1,false));
+base.setObstacles();
+}
+protected override void setEnemies()
+{
+base.setEnemies();
+}

@@ -1,0 +1,299 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Pipeline="Microsoft.Xna.Framework.Content.Pipeline">
+  <Asset Type="Pipeline:BuildItemCollection">
+    <Item>
+      <Source>Fonts\startMenuFont.spritefont</Source>
+      <Name>Fonts\startMenuFont</Name>
+      <Importer>FontDescriptionImporter</Importer>
+      <Processor>FontDescriptionProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Fonts\startMenuFont.xnb</Output>
+      <Time>2011-07-19T02:29:24.4541914+02:00</Time>
+    </Item>
+    <Item>
+      <Source>Fonts\chooseNameFont.spritefont</Source>
+      <Name>Fonts\chooseNameFont</Name>
+      <Importer>FontDescriptionImporter</Importer>
+      <Processor>FontDescriptionProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Fonts\chooseNameFont.xnb</Output>
+      <Time>2011-07-18T00:06:14.9016228+02:00</Time>
+    </Item>
+    <Item>
+      <Source>Shrine_BG.jpg</Source>
+      <Name>Shrine_BG</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Shrine_BG.xnb</Output>
+      <Time>2011-07-04T22:54:19.9971611+02:00</Time>
+    </Item>
+    <Item>
+      <Source>Marisa.png</Source>
+      <Name>Marisa</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Marisa.xnb</Output>
+      <Time>2011-07-04T23:14:47.1003474+02:00</Time>
+    </Item>
+    <Item>
+      <Source>Reimu.png</Source>
+      <Name>Reimu</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Reimu.xnb</Output>
+      <Time>2011-07-04T23:14:47.110348+02:00</Time>
+    </Item>
+    <Item>
+      <Source>TestArea.jpg</Source>
+      <Name>TestArea</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\TestArea.xnb</Output>
+      <Time>2011-07-08T22:31:43.7057095+02:00</Time>
+    </Item>
+    <Item>
+      <Source>Cursor1.png</Source>
+      <Name>Cursor1</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Cursor1.xnb</Output>
+      <Time>2011-07-09T17:21:53.5314952+02:00</Time>
+    </Item>
+    <Item>
+      <Source>Cursor2.png</Source>
+      <Name>Cursor2</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Cursor2.xnb</Output>
+      <Time>2011-07-09T17:21:53.5344953+02:00</Time>
+    </Item>
+    <Item>
+      <Source>Cirno.png</Source>
+      <Name>Cirno</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Cirno.xnb</Output>
+      <Time>2011-07-11T02:12:08.607061+02:00</Time>
+    </Item>
+    <Item>
+      <Source>TestIcon.png</Source>
+      <Name>TestIcon</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\TestIcon.xnb</Output>
+      <Time>2011-07-11T17:20:06.4875266+02:00</Time>
+    </Item>
+    <Item>
+      <Source>gohan.png</Source>
+      <Name>gohan</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\gohan.xnb</Output>
+      <Time>2011-07-11T17:46:47.1040766+02:00</Time>
+    </Item>
+    <Item>
+      <Source>MinimapBG.png</Source>
+      <Name>MinimapBG</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\MinimapBG.xnb</Output>
+      <Time>2011-07-11T17:46:47.1150772+02:00</Time>
+    </Item>
+    <Item>
+      <Source>TileSheet.png</Source>
+      <Name>TileSheet</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\TileSheet.xnb</Output>
+      <Time>2011-07-11T17:46:47.1180774+02:00</Time>
+    </Item>
+    <Item>
+      <Source>BattleHud.png</Source>
+      <Name>BattleHud</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\BattleHud.xnb</Output>
+      <Time>2011-07-15T22:25:39.2708181+02:00</Time>
+    </Item>
+    <Item>
+      <Source>BG\DormEntrance.jpg</Source>
+      <Name>BG\DormEntrance</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\BG\DormEntrance.xnb</Output>
+      <Time>2011-07-17T17:05:07.3464013+02:00</Time>
+    </Item>
+    <Item>
+      <Source>BG\DormLounge.jpg</Source>
+      <Name>BG\DormLounge</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\BG\DormLounge.xnb</Output>
+      <Time>2011-07-17T17:05:07.3494015+02:00</Time>
+    </Item>
+    <Item>
+      <Source>BG\DormRoom.jpg</Source>
+      <Name>BG\DormRoom</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\BG\DormRoom.xnb</Output>
+      <Time>2011-07-17T17:05:07.357402+02:00</Time>
+    </Item>
+    <Item>
+      <Source>BG\DormRoomDoor.jpg</Source>
+      <Name>BG\DormRoomDoor</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\BG\DormRoomDoor.xnb</Output>
+      <Time>2011-07-17T17:05:07.3614022+02:00</Time>
+    </Item>
+    <Item>
+      <Source>BG\Shrine.jpg</Source>
+      <Name>BG\Shrine</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\BG\Shrine.xnb</Output>
+      <Time>2011-07-17T17:05:07.3644024+02:00</Time>
+    </Item>
+    <Item>
+      <Source>BG\TrainStation.jpg</Source>
+      <Name>BG\TrainStation</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\BG\TrainStation.xnb</Output>
+      <Time>2011-07-17T17:05:07.3684026+02:00</Time>
+    </Item>
+    <Item>
+      <Source>Character\Protagonist.png</Source>
+      <Name>Character\Protagonist</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Character\Protagonist.xnb</Output>
+      <Time>2011-07-17T17:08:27.246835+02:00</Time>
+    </Item>
+    <Item>
+      <Source>Character\Supervisor.png</Source>
+      <Name>Character\Supervisor</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Character\Supervisor.xnb</Output>
+      <Time>2011-07-17T17:08:27.2548355+02:00</Time>
+    </Item>
+    <Item>
+      <Source>Character\Takao.png</Source>
+      <Name>Character\Takao</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Character\Takao.xnb</Output>
+      <Time>2011-07-19T00:16:47.384073+02:00</Time>
+    </Item>
+    <Item>
+      <Source>Circle30.png</Source>
+      <Name>Circle30</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Circle30.xnb</Output>
+      <Time>2011-07-17T23:11:13.1267721+02:00</Time>
+    </Item>
+    <Item>
+      <Source>WhiteDot.bmp</Source>
+      <Name>WhiteDot</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\WhiteDot.xnb</Output>
+      <Time>2011-07-18T15:40:25.6140171+02:00</Time>
+    </Item>
+    <Item>
+      <Source>Transition.png</Source>
+      <Name>Transition</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\Transition.xnb</Output>
+      <Time>2011-07-18T19:51:27.103485+02:00</Time>
+    </Item>
+    <Item>
+      <Source>DialogBox.png</Source>
+      <Name>DialogBox</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\DialogBox.xnb</Output>
+      <Time>2011-07-19T01:13:55.4771487+02:00</Time>
+    </Item>
+    <Item>
+      <Source>itemSheet.png</Source>
+      <Name>itemSheet</Name>
+      <Importer>TextureImporter</Importer>
+      <Processor>TextureProcessor</Processor>
+      <Options>None</Options>
+      <Output>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\itemSheet.xnb</Output>
+      <Time>2011-12-16T03:18:27.9725034+01:00</Time>
+    </Item>
+    <BuildSuccessful>true</BuildSuccessful>
+    <Settings>
+      <ContentProjectGUID>{BC4C761B-7CDC-4A3A-AF03-176F71638641}</ContentProjectGUID>
+      <TargetPlatform>Windows</TargetPlatform>
+      <TargetProfile>Reach</TargetProfile>
+      <BuildConfiguration>Debug</BuildConfiguration>
+      <CompressContent>false</CompressContent>
+      <RootDirectory>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProjectContent\</RootDirectory>
+      <LoggerRootDirectory>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\</LoggerRootDirectory>
+      <IntermediateDirectory>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\obj\x86\Debug\</IntermediateDirectory>
+      <OutputDirectory>C:\Users\Kenneth\Documents\Code st0ff\DistortionProject\DistortionProject\DistortionProject\bin\x86\Debug\Content\</OutputDirectory>
+    </Settings>
+    <Assemblies>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.XImporter.dll</Key>
+        <Value>2011-09-01T16:22:30+02:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.VideoImporters.dll</Key>
+        <Value>2011-09-01T16:22:30+02:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.TextureImporter.dll</Key>
+        <Value>2011-09-01T16:22:30+02:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.FBXImporter.dll</Key>
+        <Value>2011-09-01T16:22:30+02:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.EffectImporter.dll</Key>
+        <Value>2011-09-01T16:22:30+02:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Program Files (x86)\Microsoft XNA\XNA Game Studio\v4.0\References\Windows\x86\Microsoft.Xna.Framework.Content.Pipeline.AudioImporters.dll</Key>
+        <Value>2011-09-01T16:22:30+02:00</Value>
+      </Assembly>
+      <Assembly>
+        <Key>C:\Windows\Microsoft.Net\assembly\GAC_32\Microsoft.Xna.Framework.Content.Pipeline\v4.0_4.0.0.0__842cf8be1de50553\Microsoft.Xna.Framework.Content.Pipeline.dll</Key>
+        <Value>2012-07-13T00:28:51.1936266+02:00</Value>
+      </Assembly>
+    </Assemblies>
+  </Asset>
+</XnaContent>

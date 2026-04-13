@@ -1,0 +1,35 @@
+protected override void setStage()
+{
+levelStage.setBorderTile(0,-7,0);
+levelStage.setBorderTile(0,-6,0);
+levelStage.setBorderTile(0,-5,0);
+levelStage.setBorderTile(0,-4,0);
+levelStage.setBorderTile(0,-3,0);
+levelStage.setBorderTile(0,-2,0);
+levelStage.setBorderTile(0,-1,0);
+levelStage.setBorderTile(0,0,0);
+levelStage.setBorderTile(0,1,0);
+levelStage.setBorderTile(0,2,0);
+levelStage.setBorderTile(0,3,0);
+levelStage.setBorderTile(0,4,0);
+base.setStage();
+}
+protected override void setInteractables()
+{
+base.setInteractables();
+}
+protected override void setObstacles()
+{
+Obstacles.Add(new Shelf(game, spriteBatch, levelStage,-4,6,6));
+base.setObstacles();
+}
+protected override void setEnemies()
+{
+Knife enemy0 = new Knife(game, spriteBatch, levelStage,obstacles,3,4,3,1,1,1);
+enemy0.setStats(new Object[]{3,6,true,ShotType.Normal,4,false,true,400});
+enemies.Add(enemy0);
+Bat enemy1 = new Bat(game, spriteBatch, levelStage,obstacles,0,6,1,1,1,1);
+enemy1.setStats(new Object[]{5,AttackType.Swoop,SplitType.None});
+enemies.Add(enemy1);
+base.setEnemies();
+}
